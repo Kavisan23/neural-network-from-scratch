@@ -1,0 +1,9 @@
+# Virtuelle Python-Umgebung
+.venv/
+
+# Automatisch generierte Python-Dateien
+__pycache__/
+*.pyc
+
+# Lokale Editor-Einstellungen
+.vscode/
