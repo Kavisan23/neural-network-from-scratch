@@ -1,9 +1,24 @@
-# Virtuelle Python-Umgebung
+# Virtual environment
 .venv/
+venv/
 
-# Automatisch generierte Python-Dateien
+# Python cache and bytecode
 __pycache__/
-*.pyc
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
-# Lokale Editor-Einstellungen
+# Local editor and OS files
 .vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local secrets/configuration
+.env
+.env.*
+!.env.example
+
+# Temporary files and logs
+*.log
